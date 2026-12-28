@@ -77,6 +77,7 @@
       id: "hero", title: "الهيرو", hint: "أول شاشة: العنوان، الجملة الرئيسية، الزرارين، والصورة الشخصية.",
       groups: [
         { title: "النصوص", fields: [F.bi("hero.eyebrow", "السطر الصغير فوق الاسم"), F.bia("hero.headline", "الجملة الرئيسية"), F.bia("hero.sub", "السطر التوضيحي"), F.bi("hero.cta1", "الزرار الأول"), F.bi("hero.cta2", "الزرار التاني")] },
+        { title: "نصوص الهيرو المثبت", fields: [F.bi("hero.copyA.l1", "السطر الأول (فاتح)"), F.bi("hero.copyA.l2", "السطر الثاني (غامق)"), F.bi("hero.copyB.l1", "السطر الأول في النهاية"), F.bi("hero.copyB.l2", "السطر الثاني في النهاية"), F.bia("hero.copyB.p", "النص بعد الفيلم")] },
         { title: "كلمات الهيرو", fields: [F.list("hero.words", "الكلمات (٣)", [F.bi("", "الكلمة")], { ar: "", en: "" }, "")] },
         { title: "الصور", fields: [F.img("hero.bg", "صورة الخلفية"), F.img("hero.portrait.src", "الصورة الشخصية"), F.bool("hero.portrait.ph", "الصورة الشخصية مؤقتة (تظهر الشارة)"), F.bi("hero.portraitCaption", "تعليق تحت الصورة"), F.txt("hero.portraitYear", "السنة تحت الصورة")] }
       ]
@@ -123,10 +124,17 @@
       ]
     },
     {
-      id: "vision", title: "رؤيتي", hint: "السكشن بالصورة الكاملة والركائز الثلاث.",
+      id: "proof", title: "الأرقام", hint: "عنوان الإنجازات + خانات الأرقام. الخانة الفاضية تظهر بشرطة وشارة «مؤقت».",
       groups: [
-        { title: "المحتوى", fields: [F.bi("vision.eyebrow", "العنوان الصغير"), F.bia("vision.statement", "الجملة الرئيسية"), F.bia("vision.body", "النص"), F.img("vision.img", "الصورة")] },
-        { title: "الركائز", fields: [F.list("vision.pillars", "الركائز", [F.txt("n", "الرقم"), F.bi("title", "العنوان"), F.bia("body", "النص"), F.bool("ph", "نص مؤقت")], { n: "04", title: { ar: "", en: "" }, body: { ar: "", en: "" }, ph: true }, "title")] }
+        { title: "العنوان", fields: [F.bi("proof.eyebrow", "العنوان الصغير"), F.bi("proof.l1", "السطر الأول"), F.bi("proof.l2", "السطر الثاني"), F.bi("proof.accent", "الكلمة الملوّنة في السطر الثاني"), F.bia("proof.lead", "النص التوضيحي")] },
+        { title: "الأرقام", fields: [F.list("proof.stats", "أربع خانات", [F.txt("value", "الرقم"), F.bi("label", "الوصف"), F.bool("ph", "مؤقت")], { value: "", label: { ar: "", en: "" }, ph: true }, "label")] }
+      ]
+    },
+    {
+      id: "vision", title: "رؤيتي", hint: "شريط الصورة العريض: العنوان، النص، ورقم الخانة.",
+      groups: [
+        { title: "المحتوى", fields: [F.bi("vision.eyebrow", "العنوان الصغير"), F.bia("vision.statement", "الجملة الرئيسية"), F.bia("vision.body", "النص")] },
+        { title: "خانة الرقم", fields: [F.txt("band.statValue", "الرقم (فاضي = مؤقت)"), F.bi("band.statLabel", "الوصف")] }
       ]
     },
     {

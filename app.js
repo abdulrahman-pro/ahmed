@@ -176,6 +176,7 @@
 
   /* ---- frame cache */
   var build = { slots: [], avail: 0, done: false, total: 0, failed: false };
+  window.__hb = function () { return { avail: build.avail, done: build.done, total: build.total, failed: build.failed, tShow: tShow, heroP: heroP }; };
   var bmps = new Map();
   var bmpInFlight = 0;
   var shownBmp = -1;
@@ -188,11 +189,12 @@
       'var W=cfg.w,H=cfg.h;',
       'var canvas=new OffscreenCanvas(W,H), ctx=canvas.getContext("2d");',
       'var mp4=self.MP4Box.createFile();',
-      'var samples=[], fed=0, out=0, pending=0, finished=false;',
+      'var samples=[], fed=0, out=0, pending=0, finished=false, complete=false;',
       'var dec=null;',
       'function post(m){ self.postMessage(m); }',
       'function flush(){',
       '  if(fed>=samples.length){',
+      '    if(!complete){ setTimeout(flush,20); return; }',
       '    if(pending>0){ setTimeout(flush,30); return; }',
       '    if(!finished && dec){ try{ dec.flush(); }catch(e){} finished=true; post({done:true}); }',
       '    return;',
@@ -229,6 +231,7 @@
       '    dec.configure({codec:track.codec,description:desc,codedWidth:track.video.width,codedHeight:track.video.height,optimizeForLatency:true});',
       '  }catch(err){ post({err:"decoder "+err}); return; }',
       '  mp4.setExtractionOptions(track.id,null,{nbSamples:1});',
+      '  mp4.onComplete=function(){ complete=true; };',
       '  mp4.onSamples=function(id,user,ss){ for(var k=0;k<ss.length;k++) samples.push(ss[k]); };',
       '  mp4.start();',
       '  setTimeout(flush,50);',
