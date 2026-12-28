@@ -136,7 +136,7 @@ window.SITE = {
       ar: "مش قصة وظيفة — قصة اختيار. من أول خطوة في عالم العقارات، لحد رؤية بتكبر كل يوم.",
       en: "Not a job story — a choice. From the first step into real estate to a vision that grows every day."
     },
-    images: ["img/story-1.webp", "img/story-2.webp", "img/story-3.webp"],
+    images: ["media/sc-1.webp", "media/sc-3.webp", "media/sc-5.webp"],
     items: [
       {
         n: "01",
@@ -309,80 +309,80 @@ window.SITE = {
     items: [
       {
         name: { ar: "اسم المشروع 01", en: "Project name 01" },
-        location: { ar: "المكان", en: "Location" },
+        location: { ar: "—", en: "—" },
         type: { ar: "سكني", en: "Residential" },
         status: { ar: "مكتمل", en: "Completed" },
         desc: {
           ar: "وصف قصير للمشروع: الحجم، عدد الوحدات، ودورك في التسويق أو البيع.",
           en: "A short project description: size, unit count, and your role in marketing or sales."
         },
-        img: "img/proj-1.webp",
-        gallery: ["img/proj-1.webp", "img/gal-1.webp", "img/story-1.webp"],
+        img: "media/sc-3.webp",
+        gallery: ["media/sc-3.webp", "media/sc-4.webp", "media/sc-5.webp"],
         ph: true
       },
       {
         name: { ar: "اسم المشروع 02", en: "Project name 02" },
-        location: { ar: "المكان", en: "Location" },
+        location: { ar: "—", en: "—" },
         type: { ar: "كمبوند", en: "Compound" },
         status: { ar: "قيد الإنشاء", en: "Under construction" },
         desc: {
           ar: "وصف قصير للمشروع، والمرحلة اللي وصلها، وأهم ما يميّزه.",
           en: "A short description, the phase it reached, and what sets it apart."
         },
-        img: "img/proj-2.webp",
-        gallery: ["img/proj-2.webp", "img/gal-3.webp", "img/gal-5.webp"],
+        img: "media/sc-5.webp",
+        gallery: ["media/sc-5.webp", "media/sc-6.webp", "media/sc-7.webp"],
         ph: true
       },
       {
         name: { ar: "اسم المشروع 03", en: "Project name 03" },
-        location: { ar: "المكان", en: "Location" },
+        location: { ar: "—", en: "—" },
         type: { ar: "بنتهاوس", en: "Penthouse" },
         status: { ar: "مكتمل", en: "Completed" },
         desc: {
           ar: "تفاصيل الوحدة: المساحة، الإطلالة، ومستوى التشطيب.",
           en: "Unit details: area, view, and finish level."
         },
-        img: "img/proj-3.webp",
-        gallery: ["img/proj-3.webp", "img/gal-6.webp", "img/story-3.webp"],
+        img: "media/sc-5.webp",
+        gallery: ["media/sc-5.webp", "media/sc-6.webp", "media/sc-7.webp"],
         ph: true
       },
       {
         name: { ar: "اسم المشروع 04", en: "Project name 04" },
-        location: { ar: "المكان", en: "Location" },
+        location: { ar: "—", en: "—" },
         type: { ar: "إداري", en: "Office" },
         status: { ar: "قيد الإنشاء", en: "Under construction" },
         desc: {
           ar: "وصف المشروع الإداري: الموقع، المساحات، والعميل المستهدف.",
           en: "The commercial brief: location, floor plates, and target client."
         },
-        img: "img/proj-4.webp",
-        gallery: ["img/proj-4.webp", "img/gal-4.webp", "img/gal-2.webp"],
+        img: "media/sc-7.webp",
+        gallery: ["media/sc-7.webp", "media/sc-8.webp", "media/sc-1.webp"],
         ph: true
       },
       {
         name: { ar: "اسم المشروع 05", en: "Project name 05" },
-        location: { ar: "المكان", en: "Location" },
+        location: { ar: "—", en: "—" },
         type: { ar: "ساحلي", en: "Waterfront" },
         status: { ar: "مكتمل", en: "Completed" },
         desc: {
           ar: "وصف المشروع الساحلي: المرحلة، الوحدات، وموسم البيع.",
           en: "The waterfront brief: phase, units, and sales season."
         },
-        img: "img/proj-5.webp",
-        gallery: ["img/proj-5.webp", "img/gal-3.webp", "img/gal-1.webp"],
+        img: "media/sc-1.webp",
+        gallery: ["media/sc-1.webp", "media/sc-2.webp", "media/sc-3.webp"],
         ph: true
       },
       {
         name: { ar: "اسم المشروع 06", en: "Project name 06" },
-        location: { ar: "المكان", en: "Location" },
+        location: { ar: "—", en: "—" },
         type: { ar: "سكني فاخر", en: "Luxury residential" },
         status: { ar: "مكتمل", en: "Completed" },
         desc: {
           ar: "وصف قصير: التصميم، الخدمات، ونوع العملاء.",
           en: "A short description: design, amenities, and the client profile."
         },
-        img: "img/proj-6.webp",
-        gallery: ["img/proj-6.webp", "img/gal-7.webp", "img/gal-8.webp"],
+        img: "media/sc-3.webp",
+        gallery: ["media/sc-3.webp", "media/sc-4.webp", "media/sc-5.webp"],
         ph: true
       }
     ]
