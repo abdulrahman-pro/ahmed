@@ -219,7 +219,7 @@ body.menu-open .menu a.m-link{opacity:1;transform:none}
 }
 html[lang="ar"] .hero h1{line-height:1.34;letter-spacing:0;font-size:clamp(2.5rem,5.8vw,5rem)}
 .hero .name-alt{
-  display:flex;align-items:center;gap:.9rem;margin-top:1.5rem;
+  display:flex;align-items:center;gap:.9rem;margin-top:2rem;
   font-size:clamp(.62rem,1.1vw,.78rem);letter-spacing:.36em;text-transform:uppercase;color:var(--gold);
 }
 html[lang="ar"] .hero .name-alt{letter-spacing:.2em}
