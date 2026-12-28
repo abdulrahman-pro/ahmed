@@ -11,7 +11,14 @@ const data = ctx.window.SITE;
 const R = ctx.window.SITE_RENDER;
 
 const tpl = fs.readFileSync(path.join(dir, 'index.tpl.html'), 'utf8');
-const V = (data.build || '1').replace(/-/g, '');
+const V = (() => {
+  const crypto = require('crypto');
+  const h = crypto.createHash('sha1');
+  ['site.css', 'app.js', 'index.html'].forEach(f => {
+    try { h.update(fs.readFileSync(path.join(dir, f))); } catch (e) {}
+  });
+  return h.digest('hex').slice(0, 8);
+})();
 const BASE = 'https://abdulrahman-pro.github.io/ahmed/';
 
 function page(lang) {
