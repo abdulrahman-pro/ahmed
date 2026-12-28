@@ -273,10 +273,10 @@
         while (build.slots[build.avail]) build.avail++;
       }
       if (m.done) build.done = true;
-      if (m.err) { wk.terminate(); useVideoFallback(); }
+      if (m.err) { window.__wkerr = m.err; wk.terminate(); useVideoFallback(); }
     };
     wk.onerror = function () { useVideoFallback(); };
-    wk.postMessage({ url: url, mp4box: 'vendor/mp4box.all.min.js', w: w, h: h });
+    wk.postMessage({ url: new URL(url, location.href).href, mp4box: new URL('vendor/mp4box.all.min.js', location.href).href, w: w, h: h });
   }
 
   function getBitmap(i) {
@@ -349,8 +349,10 @@
       var ctx = cv.getContext('2d');
 
       if (build.failed && videoFallback && videoFallback.readyState >= 2) {
-        var vt = Math.min(tShow, videoFallback.duration || T_END);
-        if (Math.abs(videoFallback.currentTime - vt) > .04) videoFallback.currentTime = vt;
+        var vt = Math.min(tShow, (videoFallback.duration || T_END) - .05);
+        if (!videoFallback.seeking && Math.abs(videoFallback.currentTime - vt) > .06) {
+          try { videoFallback.currentTime = vt; } catch (e) {}
+        }
         var vs = videoFallback.videoWidth || 16, vh = videoFallback.videoHeight || 9;
         var s2 = Math.max(cw / vs, chh / vh);
         ctx.drawImage(videoFallback, (cw - vs * s2) * ax, (chh - vh * s2) * .5, vs * s2, vh * s2);
