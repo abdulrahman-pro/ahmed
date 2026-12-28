@@ -214,11 +214,12 @@ body.menu-open .menu a.m-link{opacity:1;transform:none}
 .hero-eyebrow{margin-bottom:1.6rem}
 .hero h1{
   font-family:var(--ffd);font-weight:300;margin:0;
-  font-size:clamp(2.9rem,8.4vw,7.2rem);line-height:1.02;letter-spacing:-.015em;
+  font-size:clamp(2.7rem,6.4vw,5.6rem);line-height:1.04;letter-spacing:-.015em;
+  max-width:100%;
 }
-html[lang="ar"] .hero h1{line-height:1.1}
+html[lang="ar"] .hero h1{line-height:1.34;letter-spacing:0;font-size:clamp(2.5rem,5.8vw,5rem)}
 .hero .name-alt{
-  display:flex;align-items:center;gap:.9rem;margin-top:1.1rem;
+  display:flex;align-items:center;gap:.9rem;margin-top:1.5rem;
   font-size:clamp(.62rem,1.1vw,.78rem);letter-spacing:.36em;text-transform:uppercase;color:var(--gold);
 }
 html[lang="ar"] .hero .name-alt{letter-spacing:.2em}
@@ -562,3 +563,10 @@ html[lang="ar"] .foot .tag{letter-spacing:0;text-transform:none;font-size:.74rem
 .modal-body .chip{margin-top:.2rem}
 .pillar .chip{color:var(--gold)}
 .gal-item .cap{text-align:start}
+
+/* short viewports */
+@media (max-height:780px){
+  .hero-headline{margin-top:1rem;font-size:clamp(1rem,1.5vw,1.3rem)}
+  .hero-words{margin-top:1.4rem;padding-top:.9rem}
+  .hero-inner{padding-top:6rem}
+}

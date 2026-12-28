@@ -10,7 +10,7 @@ window.SITE = {
 
   brand: {
     name: { ar: "أحمد السعودي", en: "AHMED EL SAOUDY" },
-    nameAlt: { ar: "AHMED EL SAOUDY", en: "أحمد السعودي" },
+    nameAlt: { ar: "أحمد السعودي", en: "AHMED EL SAOUDY" },
     monogram: "AS",
     role: { ar: "عقارات", en: "REAL ESTATE" }
   },
