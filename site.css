@@ -871,3 +871,48 @@ html[lang="ar"] .f-end { letter-spacing: 0; font-size: 12px; }
 /* RTL: mirror the film so the empty paper sits on the reading side */
 html[dir="rtl"] .hero .media img,
 html[dir="rtl"] .hero .media canvas { transform: scaleX(-1); }
+
+/* mobile menu */
+.nav .burger { display: none; }
+.nav .menu { display: none; }
+@media (max-width: 820px) {
+  .nav .burger {
+    display: inline-flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    width: 30px;
+    height: 27px;
+    padding: 0 6px;
+    margin-inline-start: 4px;
+    border: 0;
+    background: none;
+    cursor: pointer;
+  }
+  .nav .burger span { display: block; height: 1px; width: 100%; background: var(--ink); transition: transform .3s, opacity .3s; }
+  .nav .burger[aria-expanded="true"] span:first-child { transform: translateY(2.5px) rotate(45deg); }
+  .nav .burger[aria-expanded="true"] span:last-child { transform: translateY(-2.5px) rotate(-45deg); }
+  .nav .menu.on {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 4px;
+    position: fixed;
+    inset: 0;
+    z-index: 70;
+    padding: 0 8vw;
+    background: #101010;
+    color: #F4F0E8;
+    overflow-y: auto;
+  }
+  .nav .menu.on a {
+    padding: 12px 0;
+    font-family: var(--serif);
+    font-size: 24px;
+    line-height: 1.35;
+    color: #F4F0E8;
+    border-bottom: 1px solid rgba(244, 240, 232, .12);
+  }
+  .nav .menu.on a:hover { color: var(--gold); }
+  .nav .menu.on .menu-lang { margin-top: 18px; font-family: var(--sans); font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--gold); border: 0; }
+}

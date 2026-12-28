@@ -52,6 +52,13 @@
         '<nav class="links">' + links + '</nav>' +
         '<a class="q" href="#contact">' + p(d.nav[7].label, L) + '</a>' +
         '<a class="lang" href="' + other + '" data-lang="' + (L === 'ar' ? 'en' : 'ar') + '" title="' + p(d.ui.langTitle, L) + '">' + otherLabel + '</a>' +
+        '<button class="burger" type="button" aria-label="' + (L === 'ar' ? 'القائمة' : 'Menu') + '" aria-expanded="false"><span></span><span></span></button>' +
+      '</div>' +
+      '<div class="menu" id="menu">' +
+        d.nav.map(function (n) {
+          return '<a href="#' + n.id + '">' + p(n.label, L) + '</a>';
+        }).join('') +
+        '<a class="menu-lang" href="' + other + '">' + (L === 'ar' ? 'English' : 'العربية') + '</a>' +
       '</div>' +
     '</header>';
   }

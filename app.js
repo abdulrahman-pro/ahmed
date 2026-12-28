@@ -600,6 +600,22 @@
     });
   }
 
+  /* ------------------------------------------------------------ mobile menu */
+  var burger = doc.querySelector('.nav .burger');
+  var menu = doc.querySelector('.nav .menu');
+  if (burger && menu) {
+    burger.addEventListener('click', function () {
+      var on = menu.classList.toggle('on');
+      burger.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+    menu.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        menu.classList.remove('on');
+        burger.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
+
   /* ------------------------------------------------------------ language switch */
   doc.querySelectorAll('.lang').forEach(function (a) {
     a.addEventListener('click', function () {
