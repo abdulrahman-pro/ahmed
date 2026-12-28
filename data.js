@@ -483,14 +483,14 @@ window.SITE = {
       en: "Architectural frames and project scenes — high-quality placeholders to be replaced with your own photos and interviews."
     },
     items: [
-      { src: "img/gal-1.webp", type: "image", caption: { ar: "لقطة معمارية", en: "Architectural frame" }, ph: true },
-      { src: "img/gal-2.webp", type: "image", caption: { ar: "برج في المدينة", en: "Tower in the city" }, ph: true },
-      { src: "img/gal-3.webp", type: "image", caption: { ar: "مجتمع سكني", en: "Residential community" }, ph: true },
-      { src: "img/gal-4.webp", type: "image", caption: { ar: "مدخل فندقي", en: "Grand entrance" }, ph: true },
-      { src: "img/gal-5.webp", type: "image", caption: { ar: "موقع إنشاء", en: "Construction site" }, ph: true },
-      { src: "img/gal-6.webp", type: "image", caption: { ar: "المدينة ليلًا", en: "City at night" }, ph: true },
-      { src: "img/gal-7.webp", type: "image", caption: { ar: "سلّم داخلي", en: "Interior staircase" }, ph: true },
-      { src: "img/gal-8.webp", type: "image", caption: { ar: "تفصيلة خشب", en: "Timber detail" }, ph: true }
+      { src: "media/sc-1.webp", type: "image", caption: { ar: "لقطة معمارية", en: "Architectural frame" }, ph: true },
+      { src: "media/sc-2.webp", type: "image", caption: { ar: "فيلا على البحر", en: "Villa on the sea" }, ph: true },
+      { src: "media/sc-3.webp", type: "image", caption: { ar: "شرفة مفتوحة", en: "Open terrace" }, ph: true },
+      { src: "media/sc-4.webp", type: "image", caption: { ar: "مدخل الحجر", en: "Stone entrance" }, ph: true },
+      { src: "media/sc-5.webp", type: "image", caption: { ar: "موقع الإنشاء", en: "Construction site" }, ph: true },
+      { src: "media/sc-6.webp", type: "image", caption: { ar: "واجهة بحرية", en: "Sea-facing facade" }, ph: true },
+      { src: "media/sc-7.webp", type: "image", caption: { ar: "مسبح على الجرف", en: "Cliff-edge pool" }, ph: true },
+      { src: "media/sc-8.webp", type: "image", caption: { ar: "ضوء المغرب", en: "Evening light" }, ph: true }
     ]
   },
 
