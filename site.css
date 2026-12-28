@@ -437,11 +437,11 @@ html[lang="ar"] .gal-item .cap{letter-spacing:0;text-transform:none;font-size:.7
 .gal-item .play{position:absolute;inset:0;display:grid;place-items:center;color:var(--ivory)}
 .gal-item .play svg{width:52px;height:52px}
 
-.lb{position:fixed;inset:0;z-index:85;display:none;background:rgba(8,8,8,.96);padding:clamp(1rem,3vw,2rem)}
-.lb.is-open{display:grid;grid-template-rows:1fr auto;gap:1rem}
-.lb-stage{position:relative;display:grid;place-items:center;min-height:0}
+.lb{position:fixed;inset:0;z-index:85;display:none;background:rgba(8,8,8,.96);padding:clamp(.9rem,2.4vw,1.6rem)}
+.lb.is-open{display:grid;grid-template-rows:minmax(0,1fr) auto;gap:.6rem}
+.lb-stage{position:relative;display:grid;place-items:center;min-height:0;overflow:hidden}
 .lb-stage img,.lb-stage video{max-width:100%;max-height:100%;object-fit:contain}
-.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--muted);font-size:.75rem}
+.lb-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;color:var(--muted);font-size:.75rem;min-height:44px;padding-block:.2rem}
 .lb-nav{display:flex;gap:.5rem}
 .lb-nav button,.lb-close{width:44px;height:44px;border:1px solid var(--line);display:grid;place-items:center;color:var(--ivory)}
 .lb-nav button:hover,.lb-close:hover{background:var(--gold);color:#141210;border-color:var(--gold)}
