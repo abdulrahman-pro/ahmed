@@ -602,7 +602,7 @@
 
   /* ------------------------------------------------------------ mobile menu */
   var burger = doc.querySelector('.nav .burger');
-  var menu = doc.querySelector('.nav .menu');
+  var menu = doc.querySelector('.menu');
   if (burger && menu) {
     burger.addEventListener('click', function () {
       var on = menu.classList.toggle('on');
