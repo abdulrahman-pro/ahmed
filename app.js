@@ -336,6 +336,8 @@
       if (on !== copyB.classList.contains('on')) {
         copyB.classList.toggle('on', on);
         charsIn(copyB, on);
+        var scB = doc.querySelector('.hero .scrimB');
+        if (scB) scB.classList.toggle('on', on);
       }
     }
 

@@ -61,7 +61,7 @@
     return '<section class="hero" id="top" data-video="media/build.mp4" data-plate="media/plate.webp">' +
       '<div class="stick">' +
         '<div class="media"><img id="heroPlate" src="media/plate.webp" alt="" fetchpriority="high" decoding="async"><canvas id="heroCv" aria-hidden="true"></canvas></div>' +
-        '<div class="scrimL"></div><div class="scrim"></div>' +
+        '<div class="scrimL"></div><div class="scrimB"></div><div class="scrim"></div>' +
         '<div class="copy copyA">' +
           '<p class="fadeup eyebrow">' + p(d.hero.eyebrow, L) + '</p>' +
           '<h1 class="split"><span class="ln l1">' + p(A.l1, L) + '</span><span class="ln l2">' + p(A.l2, L) + '</span></h1>' +
