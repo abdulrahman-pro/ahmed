@@ -486,8 +486,8 @@
   function setStage(i) {
     if (!pcard || i < 0 || i >= stages.length) return;
     var st = stages[i];
-    var sheetName = st.getAttribute('data-sheet');
-    var cell = st.getAttribute('data-cell');
+    var sheetName = st.getAttribute('data-stage-sheet');
+    var cell = st.getAttribute('data-stage-cell');
     var cap = pcard.querySelector('.cap');
     if (cap) cap.textContent = st.getAttribute('data-cap') || '';
     var olds = [].slice.call(pcard.querySelectorAll('.lay'));

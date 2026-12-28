@@ -32,6 +32,7 @@ html[lang="ar"] { --ff: var(--ff-ar); --ffd: var(--ff-ar); }
 html[lang="en"] { --ff: var(--ff-la); --ffd: var(--ff-la); }
 
 html, body { background: var(--ink); }
+section { scroll-margin-top: 88px; }
 body {
   font-family: var(--ff);
   -webkit-font-smoothing: antialiased;
@@ -391,11 +392,12 @@ html[lang="ar"] .proof .top > p { font-size: max(14px, calc(15 * var(--u))); lin
   border-radius: calc(12 * var(--u));
   overflow: hidden;
 }
+.stats .stat .chip { margin-top: 10px; }
 .stats .stat { padding: calc(26 * var(--u)) calc(28 * var(--u)); border-inline-start: 1px solid var(--line); }
 .stats .stat:first-child { border-inline-start: 0; }
 .stats b { display: block; font-family: var(--ff-la); font-size: calc(30 * var(--u)); font-weight: 500; letter-spacing: -.02em; }
-.stats span { display: block; margin-top: 8px; font-size: calc(10.5 * var(--u)); letter-spacing: .24em; text-transform: uppercase; color: rgba(244, 240, 232, .5); }
-html[lang="ar"] .stats span { letter-spacing: 0; font-size: max(10.5px, calc(12 * var(--u))); }
+.stats .stat-label { display: block; margin-top: 8px; font-size: calc(10.5 * var(--u)); letter-spacing: .24em; text-transform: uppercase; color: rgba(244, 240, 232, .5); }
+html[lang="ar"] .stats .stat-label { letter-spacing: 0; font-size: max(10.5px, calc(12 * var(--u))); }
 
 .ach-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0; margin-top: calc(80 * var(--u)); }
 .ach { padding: calc(34 * var(--u)) calc(30 * var(--u)) calc(34 * var(--u)) 0; border-top: 1px solid var(--line); }
@@ -411,6 +413,7 @@ html[lang="ar"] .ach p { font-size: max(13px, calc(14 * var(--u))); line-height:
 .gallery .stick { position: sticky; top: 0; height: 100vh; overflow: hidden; perspective: 1400px; }
 .gallery .track { position: absolute; inset: 0; transform-style: preserve-3d; }
 .slide { position: absolute; top: 0; left: 0; width: 80vw; height: 100%; will-change: transform; }
+html[dir="rtl"] .slide { left: auto; right: 0; }
 .slide .txt {
   position: absolute;
   inset-inline-start: 8vw;

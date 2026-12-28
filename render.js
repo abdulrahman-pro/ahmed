@@ -91,7 +91,7 @@
   function story(d, L) {
     var items = d.story.items.map(function (it, i) {
       var sc = sheetOf(STAGE_CELLS[i % STAGE_CELLS.length]);
-      return '<article class="stage" data-sheet="' + sc.sheet + '" data-cell="' + sc.cell + '" data-cap="' + esc(t(it.title, L)) + '">' +
+      return '<article class="stage" data-stage-sheet="' + sc.sheet + '" data-stage-cell="' + sc.cell + '" data-cap="' + esc(t(it.title, L)) + '">' +
         '<div class="badge-row"><b>' + esc(it.n) + '</b><span class="eyebrow">' + p(d.story.eyebrow, L) + '</span></div>' +
         '<h3 class="rv"><span class="ln"><span>' + p(it.title, L) + '</span></span></h3>' +
         '<p class="fadeup">' + p(it.body, L) + '</p>' +
@@ -132,7 +132,7 @@
       var v = (s.value || '').trim();
       return '<div class="stat">' +
         '<b>' + (v ? esc(v) : '—') + '</b>' +
-        '<span>' + p(s.label, L) + '</span>' +
+        '<span class="stat-label">' + p(s.label, L) + '</span>' +
         (!v ? chip(t(d.ui.phChip, L)) : '') +
       '</div>';
     }).join('');
@@ -175,7 +175,7 @@
       }).join('');
       return '<article class="slide" data-i="' + i + '">' +
         '<div class="txt">' +
-          '<p class="eyebrow">' + p(d.portfolio.eyebrow, L) + ' 0' + (i + 1) + ' / 0' + total + '</p>' +
+          '<p class="eyebrow"><span>' + p(d.portfolio.eyebrow, L) + '</span> <span class="cnt" dir="ltr">0' + (i + 1) + ' / 0' + total + '</span></p>' +
           '<h3 data-scramble>' + p(it.name, L) + '</h3>' +
           '<hr>' +
           rows +
