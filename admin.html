@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive,noimageindex">
+<title>لوحة التحكم — أحمد السعودي</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101010'/%3E%3Crect x='6.5' y='6.5' width='51' height='51' fill='none' stroke='%23C6A46A' stroke-width='1.5'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' fill='%23C6A46A' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="admin.css?v=20261228">
+</head>
+<body>
+
+<div class="gate" id="gate">
+  <form id="gateForm" autocomplete="off">
+    <div class="gmark">AS</div>
+    <h1>لوحة التحكم</h1>
+    <p>ادخل رمز الدخول عشان تعدّل محتوى الموقع بالعربي والإنجليزي.</p>
+    <input id="pin" type="password" inputmode="numeric" maxlength="12" placeholder="••••" aria-label="رمز الدخول">
+    <div class="err" id="pinErr"></div>
+    <button class="btn btn--gold" type="submit">دخول</button>
+    <p class="hint">الرمز الافتراضي 2026 — غيّره من تبويب «النشر».</p>
+  </form>
+</div>
+
+<div class="shell" id="shell" hidden>
+  <aside class="side">
+    <div class="sbrand">
+      <span class="mono">AS</span>
+      <div><b>أحمد السعودي</b><span>لوحة التحكم</span></div>
+    </div>
+    <nav id="tabs" aria-label="أقسام اللوحة"></nav>
+    <div class="sfoot">
+      <span id="saveState">التعديلات محفوظة في المتصفح</span>
+      <a href="index.html" target="_blank" rel="noopener">↗ افتح الموقع</a>
+      <button type="button" id="logout">خروج</button>
+    </div>
+  </aside>
+  <main class="main">
+    <div class="top">
+      <div>
+        <h1 id="paneTitle">عام</h1>
+        <p id="paneHint"></p>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" id="btnPreview">معاينة</button>
+        <button class="btn" type="button" id="btnExport">تنزيل data.js</button>
+        <button class="btn btn--gold" type="button" id="btnSave">حفظ</button>
+      </div>
+    </div>
+    <div id="panes"></div>
+  </main>
+</div>
+
+<div class="toast" id="toast"><span></span></div>
+
+<script src="data.js?v=20261228"></script>
+<script src="admin.js?v=20261228"></script>
+</body>
+</html>

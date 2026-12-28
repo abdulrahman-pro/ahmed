@@ -1,0 +1,13 @@
+const fs = require('fs');
+const vm = require('vm');
+const path = require('path');
+const dir = __dirname;
+const ctx = { window: {}, console, Date };
+vm.createContext(ctx);
+vm.runInContext(fs.readFileSync(path.join(dir, 'data.js'), 'utf8'), ctx, { filename: 'data.js' });
+vm.runInContext(fs.readFileSync(path.join(dir, 'site.js'), 'utf8'), ctx, { filename: 'site.js' });
+const data = ctx.window.SITE;
+const html = ctx.window.SITE_RENDER.render(data, 'ar');
+const tpl = fs.readFileSync(path.join(dir, 'index.tpl.html'), 'utf8');
+fs.writeFileSync(path.join(dir, 'index.html'), tpl.replace('{{CONTENT}}', html));
+console.log('index.html', (tpl.length + html.length) / 1024 | 0, 'KB', '| sections:', (html.match(/<section/g) || []).length);
