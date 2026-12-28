@@ -91,7 +91,42 @@ window.SITE = {
     bg: "img/hero.webp",
     portrait: { src: "img/portrait.webp", ph: true },
     portraitCaption: { ar: "صورة شخصية", en: "Portrait" },
-    portraitYear: "2026"
+    portraitYear: "2026",
+    copyA: {
+      l1: { ar: "أساس متين،", en: "Solid ground," },
+      l2: { ar: "ورؤية أبعد.", en: "a longer view." }
+    },
+    copyB: {
+      l1: { ar: "من أول خطوة", en: "From the first step" },
+      l2: { ar: "لآخر تفصيلة.", en: "to the final detail." },
+      p: {
+        ar: "كل تعامل بيبدأ بثقة، وبينتهي بتفصيلة تستاهل تفضل. الشغل هنا مش صفقة — الشغل اسم بيتبنى.",
+        en: "Every deal starts with trust and ends in a detail worth keeping. This is not about a single sale — it is a name being built."
+      }
+    }
+  },
+
+  proof: {
+    eyebrow: { ar: "الإنجازات", en: "ACHIEVEMENTS" },
+    l1: { ar: "الشغل بيبان", en: "The work shows" },
+    l2: { ar: "في النتيجة.", en: "in the result." },
+    accent: { ar: "النتيجة.", en: "the result." },
+    lead: {
+      ar: "الأرقام هنا بتتكتب بس لما تكون حقيقية وموثّقة. الخانات فاضية لحد ما تتضاف من لوحة التحكم — بدون أي تقدير أو مبالغة.",
+      en: "The numbers here go in only when they are real and verified. The slots stay empty until they are added from the dashboard — no estimates, no inflation."
+    },
+    stats: [
+      { value: "", label: { ar: "سنين الخبرة", en: "Years of experience" }, ph: true },
+      { value: "", label: { ar: "مشروع منفَّذ", en: "Projects delivered" }, ph: true },
+      { value: "", label: { ar: "عميل", en: "Clients" }, ph: true },
+      { value: "", label: { ar: "التزام بالمواعيد", en: "On-time handover" }, ph: true }
+    ]
+  },
+
+  band: {
+    img: "media/band.webp",
+    statValue: "",
+    statLabel: { ar: "سنة خبرة", en: "Years of experience" }
   },
 
   story: {

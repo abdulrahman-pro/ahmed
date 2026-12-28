@@ -1,31 +1,31 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="{{LANG}}" dir="{{DIR}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>أحمد السعودي — حكاية مثابرة ورؤية نجاح في العقارات</title>
-<meta name="description" content="الموقع الشخصي لأحمد السعودي: رحلة في عالم العقارات، مبادئ العمل، المشاريع، والرؤية القادمة. حكاية مثابرة ورؤية نجاح.">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESC}}">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="author" content="Ahmed El Saoudy">
 <meta name="theme-color" content="#101010">
-<link rel="canonical" href="https://abdulrahman-pro.github.io/ahmed/">
+<link rel="canonical" href="{{CANON}}">
 <link rel="alternate" hreflang="ar" href="https://abdulrahman-pro.github.io/ahmed/">
-<link rel="alternate" hreflang="en" href="https://abdulrahman-pro.github.io/ahmed/?lang=en">
+<link rel="alternate" hreflang="en" href="https://abdulrahman-pro.github.io/ahmed/en.html">
 <link rel="alternate" hreflang="x-default" href="https://abdulrahman-pro.github.io/ahmed/">
 
 <meta property="og:type" content="profile">
 <meta property="og:site_name" content="Ahmed El Saoudy">
-<meta property="og:title" content="أحمد السعودي — حكاية مثابرة ورؤية نجاح في العقارات">
-<meta property="og:description" content="الموقع الشخصي لأحمد السعودي: رحلة في عالم العقارات، مبادئ العمل، المشاريع، والرؤية القادمة.">
-<meta property="og:url" content="https://abdulrahman-pro.github.io/ahmed/">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESC}}">
+<meta property="og:url" content="{{CANON}}">
 <meta property="og:image" content="https://abdulrahman-pro.github.io/ahmed/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale" content="{{OGLOC}}">
+<meta property="og:locale:alternate" content="{{OGLOC2}}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="أحمد السعودي — حكاية مثابرة ورؤية نجاح في العقارات">
-<meta name="twitter:description" content="الموقع الشخصي لأحمد السعودي: رحلة في عالم العقارات، مبادئ العمل، المشاريع، والرؤية القادمة.">
+<meta name="twitter:title" content="{{TITLE}}">
+<meta name="twitter:description" content="{{DESC}}">
 <meta name="twitter:image" content="https://abdulrahman-pro.github.io/ahmed/img/og.jpg">
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23101010'/%3E%3Crect x='6.5' y='6.5' width='51' height='51' fill='none' stroke='%23C6A46A' stroke-width='1.5'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='24' fill='%23C6A46A' text-anchor='middle'%3EAS%3C/text%3E%3C/svg%3E">
@@ -33,27 +33,17 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;600&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500&family=Montserrat:wght@200;300;400;500&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261228d">
-<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@200..700&family=IBM+Plex+Sans+Arabic:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v={{V}}">
+<link rel="preload" as="image" href="media/plate.webp" fetchpriority="high">
 
-<script type="application/ld+json" id="ld-person">
-{
-  "@context": "https://schema.org",
-  "@type": "Person",
-  "name": "أحمد السعودي",
-  "alternateName": "Ahmed El Saoudy",
-  "jobTitle": "أخصائي عقارات",
-  "url": "https://abdulrahman-pro.github.io/ahmed/",
-  "image": "https://abdulrahman-pro.github.io/ahmed/img/og.jpg",
-  "description": "الموقع الشخصي لأحمد السعودي: رحلة في عالم العقارات، مبادئ العمل، المشاريع، والرؤية القادمة.",
-  "knowsLanguage": ["ar", "en"]
-}
+<script type="application/ld+json">
+{{JSONLD}}
 </script>
 </head>
 <body>
 <div id="app">{{CONTENT}}</div>
-<script src="data.js?v=20261228d"></script>
-<script src="site.js?v=20261228d"></script>
+<script src="vendor/lenis.min.js?v={{V}}" defer></script>
+<script src="app.js?v={{V}}" defer></script>
 </body>
 </html>
